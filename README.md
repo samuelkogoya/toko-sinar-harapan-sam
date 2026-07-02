@@ -111,3 +111,4 @@ Untuk kemudahan pengujian, database SQLite secara otomatis di-*generate* dan dis
 
 ---
 *Dikembangkan untuk Tugas Akhir Manajemen Sistem Informasi*
+"# toko-sinar-harapan-sam" 
